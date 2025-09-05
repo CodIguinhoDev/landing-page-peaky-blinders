@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Story Script", sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    background: url(../img/imagem-background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 48px;
+}
+
+.navigation ul {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.navigation ul li a {
+    color: white;
+    font-size: 18px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid white;
+}
+
+.navigation ul li a:hover {
+    border-bottom: 2px solid black;
+}
+
+.navigation .search {
+    cursor: pointer;
+    padding: 5px;
+    border-bottom: 2px solid white;
+}
+
+.navigation .perfil {
+    cursor: pointer;
+    padding: 5px;
+    border-bottom: 2px solid white;
+}
+
+.navigation .search:hover {
+    border-bottom: 2px solid black;
+}
+
+.navigation .perfil:hover {
+    border-bottom: 2px solid black;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-repeat: no-repeat;
+    background-size: 600px;
+}
+
+.logo-peaky-blinders {
+    width: 100%;
+}
+
+.logo-img {
+  width: 600px;
+  height: auto;
+}
+
+.descricao {
+  font-size: 16px;
+  color: white;
+  width: 25%;
+  margin-left: 8%;
+  line-height: 1.5;
+  text-transform: uppercase;    
+  letter-spacing: 1px;        
+  text-shadow: black;
+}
+
+h5 {
+    color: white;
+    font-size: 25px;
+    margin-left: 15%;
+    border: 2px solid white;
+    width: 7%;
+    border-radius: 10px;
+    background-color: black;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+h5:hover {
+    background-color: red;
+}
